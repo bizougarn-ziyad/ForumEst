@@ -1,0 +1,9 @@
+# Build output
+/build/
+
+# Eclipse local metadata
+/.metadata/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
